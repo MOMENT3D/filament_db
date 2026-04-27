@@ -1,0 +1,26 @@
+id,name,c_code,vendor,vendor_name,bm,bm_code,material,m_code,price,density,diameter,weight,w_code,temp_n,temp_m,temp_s,temp_sch,color_hex
+20201012,ABS-GF (Black),12,Moment,Moment,ABS,20,ABS-GF,20,66000,1.12,1.75,1000,10,,,,,0
+20101011,ABS (White),11,Moment,Moment,ABS,20,ABS,10,38500,1.12,1.75,1000,10,,,,,FFFFFF
+20101012,ABS (Black),12,Moment,Moment,ABS,20,ABS,10,38500,1.12,1.75,1000,10,,,,,0
+40101012,PC (Black),12,Moment,Moment,PC,40,PC,10,132000,1.2,1.75,1000,10,,,,,0
+60201012,PET-CF (Black),12,Moment,Moment,PET,60,PET-CF,20,176000,1.3,1.75,1000,10,,,,,0
+50201011,PETG-ESD (White),11,Moment,Moment,PETG,50,PETG-ESD,20,88000,1.24,1.75,1000,10,,,,,FFFFFF
+50201012,PETG-ESD (Black),12,Moment,Moment,PETG,50,PETG-ESD,20,88000,1.24,1.75,1000,10,,,,,0
+10201011,Sonic PLA (White),11,Moment,Moment,PLA,10,Sonic PLA,20,44000,1.23,1.75,1000,10,,,,,FFFFFF
+10201012,Sonic PLA (Black),12,Moment,Moment,PLA,10,Sonic PLA,20,44000,1.23,1.75,1000,10,,,,,0
+10101011,Tough PLA (White),11,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,FFFFFF
+10101012,Tough PLA (Black),12,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,0
+10101013,Tough PLA (Red),13,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,FF0000
+10101014,Tough PLA (Orange),14,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,FFA500
+10101015,Tough PLA (Yellow),15,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,FFFF00
+10101016,Tough PLA (Green),16,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,8000
+10101017,Tough PLA (Blue),17,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,0000FF
+10101018,Tough PLA (Grey),18,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,808080
+10101019,Tough PLA (Brown),19,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,8B4513
+10101020,Tough PLA (Natural),20,Moment,Moment,PLA,10,Tough PLA,10,38500,1.26,1.75,1000,10,,,,,F2F2F2
+10102011,Tough PLA (White)_2kg,11,Moment,Moment,PLA,10,Tough PLA,10,77000,1.23,1.75,2000,20,,,,,FFFFFF
+10102012,Tough PLA (Black)_2kg,12,Moment,Moment,PLA,10,Tough PLA,10,77000,1.26,1.75,2000,20,,,,,0
+30201011,TPU95A-HF (White),11,Moment,Moment,TPU,30,TPU95A-HF,20,88000,1.16,1.75,1000,10,,,,,FFFFFF
+30201012,TPU95A-HF (Black),12,Moment,Moment,TPU,30,TPU95A-HF,20,88000,1.16,1.75,1000,10,,,,,0
+30101012,TPU95A (Black),12,Moment,Moment,TPU,30,TPU95A,10,88000,1.22,1.75,1000,10,,,,,0
+30101011,TPU95A (White),11,Moment,Moment,TPU,30,TPU95A,10,88000,1.22,1.75,1000,10,,,,,FFFFFF
